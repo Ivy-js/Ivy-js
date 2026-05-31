@@ -1,5 +1,5 @@
 <img src="raphael.png" align="right" width="320" />
-hey! i'm Raphaël Massé, a 17 years old French IT student `(@epitech, marseille, france)`.
+hey! i'm Raphaël Massé, a 18 years old French IT student `(@epitech, marseille, france)`.
 
 i like coding, and fixing my everday life issues. i'm currently working on a personnal project to organize myself
 for my projects
